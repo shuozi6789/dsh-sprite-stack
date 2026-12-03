@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# local carve artifacts
+test/*_slices.png
+test/*_check.png
+test/*_viewer.html

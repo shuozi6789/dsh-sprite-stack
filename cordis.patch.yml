@@ -1,0 +1,25 @@
+# sprite-stack bundle 的装载声明。
+#
+# 干什么：往 profile 的配置树里插入一行插件 entry。
+#   - insert：新增插件行
+#   - id：行标识，全局唯一；profile 的 cordis.patch.yml 里按这个 id 覆盖 config
+#   - name：模块名，解析到本包的 index.js（Host 半侧）
+#
+# 默认配置直接写在这里。注意：profile 的 patch 层按 id 覆盖时会「整段替换」
+# config，但插件对缺省字段有默认值，只写想改的那几项即可。
+#
+# 可用的 config 字段：
+#   pythonPath  string        Python 解释器绝对路径；留空自动探测 DSH 自带运行时
+#   tool        boolean       是否注册 sprite_stack 工具，默认 true
+#   skill       boolean       是否注册运行时 skill，默认 true
+#   ui          boolean       是否注册 web 路由 / 设置页面板，默认 true
+#   maxSlices   number        单次切片上限，默认 96
+- insert:
+    - id: sprite-stack
+      name: '@local/dsh-sprite-stack'
+      config:
+        pythonPath: ''
+        tool: true
+        skill: true
+        ui: true
+        maxSlices: 96

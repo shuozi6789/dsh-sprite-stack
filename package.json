@@ -1,0 +1,38 @@
+{
+  "name": "@local/dsh-sprite-stack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sprite Stacking for DSH：把四张正交像素视图雕刻成可旋转的伪 3D 切片，含 Host 工具 sprite_stack、运行时 skill sprite-stacking、设置页 UI 面板（三合一）。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "skill",
+    "README.md"
+  ],
+  "icon": "icon.svg",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  }
+}

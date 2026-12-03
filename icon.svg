@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0f172a"/>
+  <!-- stacked slices: 3 isometric plates -->
+  <g transform="translate(32 36)">
+    <g transform="translate(0 12)">
+      <path d="M-18 0 L0 -9 L18 0 L0 9 Z" fill="#1e40af"/>
+      <path d="M-18 0 L0 9 L0 13 L-18 4 Z" fill="#172554"/>
+      <path d="M18 0 L0 9 L0 13 L18 4 Z" fill="#1e3a8a"/>
+    </g>
+    <g transform="translate(0 4)">
+      <path d="M-18 0 L0 -9 L18 0 L0 9 Z" fill="#3b82f6"/>
+      <path d="M-18 0 L0 9 L0 13 L-18 4 Z" fill="#1d4ed8"/>
+      <path d="M18 0 L0 9 L0 13 L18 4 Z" fill="#2563eb"/>
+    </g>
+    <g transform="translate(0 -4)">
+      <path d="M-18 0 L0 -9 L18 0 L0 9 Z" fill="url(#g)"/>
+      <path d="M-18 0 L0 9 L0 13 L-18 4 Z" fill="#1e40af"/>
+      <path d="M18 0 L0 9 L0 13 L18 4 Z" fill="#1d4ed8"/>
+      <circle cx="0" cy="-2" r="2.2" fill="#e0f2fe"/>
+    </g>
+  </g>
+  <!-- pixel sparkles -->
+  <rect x="8" y="10" width="3" height="3" fill="#93c5fd"/>
+  <rect x="53" y="14" width="3" height="3" fill="#bfdbfe"/>
+  <rect x="50" y="50" width="3" height="3" fill="#60a5fa"/>
+</svg>
