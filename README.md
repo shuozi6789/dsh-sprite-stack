@@ -23,7 +23,11 @@
 
 ## 安装
 
-DSH profile 的 `package.json`：
+```bash
+git clone https://github.com/shuozi6789/dsh-sprite-stack.git
+```
+
+DSH profile 的 `package.json` 指向克隆目录：
 
 ```json
 {
@@ -42,6 +46,8 @@ DSH profile 的 `package.json`：
 pnpm install
 # 在插件管理里启用 include:sprite-stack
 ```
+
+（Windows 路径用正斜杠；`file:` 指向 clone 下来的仓库根目录。）
 
 Python 3 + Pillow + NumPy 由 DSH 自带运行时提供；也可在 `cordis.patch.yml` 里用 `pythonPath` 指定。
 
